@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180">
+<rect width="900" height="180" fill="white"/>
+<g fill="#eaf1f7" stroke="#40566e"><rect x="20" y="45" width="230" height="80" rx="8"/><rect x="335" y="45" width="230" height="80" rx="8"/><rect x="650" y="45" width="230" height="80" rx="8"/></g>
+<g font-family="Arial" font-size="24" text-anchor="middle" fill="#172b40"><text x="135" y="93">Поиск</text><text x="450" y="93">Проверка</text><text x="765" y="93">Бронирование</text><text x="292" y="93">→</text><text x="607" y="93">→</text></g></svg>

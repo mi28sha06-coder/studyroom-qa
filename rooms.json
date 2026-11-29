@@ -1,0 +1,12 @@
+[
+  {
+    "id": "A101",
+    "capacity": 30,
+    "projector": true
+  },
+  {
+    "id": "A102",
+    "capacity": 20,
+    "computers": true
+  }
+]
