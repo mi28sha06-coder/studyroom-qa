@@ -1,0 +1,9 @@
+id,scenario,start,end,expected
+TC-01,Minimum duration,09:00,10:00,accept
+TC-02,Maximum duration,17:00,21:00,accept
+TC-03,Below minimum,10:00,10:59,reject
+TC-04,Above maximum,10:00,14:01,reject
+TC-05,Before opening,08:59,10:00,reject
+TC-06,After closing,20:00,21:01,reject
+TC-07,Zero duration,12:00,12:00,reject
+TC-08,Reversed interval,13:00,12:00,reject
